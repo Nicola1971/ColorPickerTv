@@ -1,0 +1,9 @@
+{
+  "name": "ColorPickerTv",
+  "type": "tv",
+  "name_in_evo": "ColorPicker",
+  "category": "Manager",
+  "description": "ColorPicker custom Tv for Evolution CMS 1.4 or later",
+  "author": "Nicola1971",
+  "image": "assets/tvs/colorpicker/thumb.webp"
+}
